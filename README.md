@@ -45,6 +45,7 @@ node src\server\main.ts --no-open          :: 不自动开浏览器
 INI快速编辑器\
   启动.bat / 构建知识库.bat    启动与知识库重建入口
   LICENSE                      MIT 许可证（仅覆盖本项目原创代码与文档）
+  NOTICE.md                    许可证范围说明（第三方素材/游戏数据/教程不在 MIT 范围内）
   README.md / CONTRIBUTING.md / SECURITY.md
   .gitignore / .gitattributes  仓库忽略规则与换行/二进制属性
   使用说明.md                  用户手册
@@ -70,7 +71,7 @@ INI快速编辑器\
 
 ### 1. 代码许可
 
-- 本项目原创源代码与文档采用 **MIT License**（见 [LICENSE](LICENSE)），版权行为 `Copyright (c) 2026 MO IniViewer contributors`。
+- 本项目原创源代码与文档采用 **MIT License**（见 [LICENSE](LICENSE)），版权行为 `Copyright (c) 2026 MO IniViewer contributors`；许可范围与例外见 [NOTICE.md](NOTICE.md)。
 - MIT 许可证**仅覆盖本项目原创代码与文档**；第三方字体、角标图片、游戏数据、社区教程内容不在授权范围内。
 - 本项目为玩家自制的非官方工具，与 EA / Westwood / 心灵终结制作组无隶属关系；游戏本体与游戏素材的版权归各自权利人。
 
@@ -140,4 +141,4 @@ node src\selftest.ts        :: 后端控制台自测
 
 ## 许可证
 
-本项目原创代码与文档以 [MIT License](LICENSE) 发布。第三方字体、角标、游戏数据与社区教程内容不在此许可范围内，亦不随仓库分发，详见 [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)。
+本项目原创代码与文档以 [MIT License](LICENSE) 发布；许可范围与例外见 [NOTICE.md](NOTICE.md)。第三方字体、角标、游戏数据与社区教程内容不在此许可范围内，亦不随仓库分发，详见 [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)。
