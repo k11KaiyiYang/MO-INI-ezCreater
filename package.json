@@ -1,0 +1,17 @@
+{
+  "name": "mo-ini-viewer",
+  "version": "1.10.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "心灵终结 3.3.6 INI 快速编辑器 v1.10 —— 本地 HTTP + HTML/CSS/TypeScript，零第三方依赖（Node.js 24 自带 SQLite 与类型擦除）",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server/main.ts",
+    "build:kb": "node tools/build-kb.mjs",
+    "build:web": "node tools/build-web.mjs",
+    "test": "node tools/run-tests.mjs",
+    "selftest": "node --disable-warning=ExperimentalWarning src/selftest.ts"
+  }
+}

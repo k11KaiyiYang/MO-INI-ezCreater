@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------
+# 换行符与二进制属性（配合 .gitignore 使用）
+# 目的：避免 Windows 上把 LF 文本整体改成 CRLF，也避免二进制被当作文本处理而损坏。
+# ---------------------------------------------------------------
+
+# 默认由 Git 自动判定文本/二进制，并做换行规范化
+* text=auto
+
+# Windows 批处理必须保持 CRLF
+*.bat text eol=crlf
+
+# ini / tsv 为游戏与数据交换格式，统一 CRLF
+*.ini text eol=crlf
+*.tsv text eol=crlf
+
+# 二进制/非文本资源：禁止换行转换与文本 diff
+*.bdf -text
+*.pcx -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.gif -text
+*.ico -text
+*.exe -text
+*.dll -text

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="心灵终结 3.3.6 INI 快速编辑器 v1.10 —— rulesmo.ini / artmo.ini 的查询、编辑、克隆与字段词典工具" />
+    <title>心灵终结 3.3.6 · INI 快速编辑器 v1.10</title>
+    <link rel="stylesheet" href="assets/app.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1115'/%3E%3Cpath d='M8 22V10h3.4a6 6 0 0 1 0 12H8Z' fill='%234f8cff'/%3E%3Crect x='18' y='10' width='5' height='12' rx='1.4' fill='%2322c55e'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot" role="status" aria-live="polite">
+        <div class="boot-logo" aria-hidden="true">INI</div>
+        <p class="boot-title">心灵终结 3.3.6 · INI 快速编辑器 v1.10</p>
+        <p class="boot-sub">正在加载界面与知识库…</p>
+      </div>
+    </div>
+    <noscript>
+      <div class="boot boot-error">
+        <p class="boot-title">需要启用 JavaScript</p>
+        <p class="boot-sub">本工具是本地单页应用，请在浏览器设置中允许本页运行 JavaScript 后刷新。</p>
+      </div>
+    </noscript>
+    <script type="module" src="js/main.js"></script>
+    <script>
+      // 兜底：若 ES Module 加载失败（浏览器过旧 / 产物缺失 / 被拦截），给出可读提示而不是白屏。
+      (function () {
+        function showBootError(text) {
+          var app = document.getElementById('app');
+          if (!app) return;
+          app.innerHTML =
+            '<div class="boot boot-error"><div class="boot-logo" aria-hidden="true">!</div>' +
+            '<p class="boot-title">界面未能加载</p><p class="boot-sub" id="boot-detail"></p>' +
+            '<pre class="boot-pre" id="boot-trace"></pre>' +
+            '<p><button class="btn btn-primary" onclick="location.reload()">重新加载页面</button></p>' +
+            '<p class="boot-hint">请确认已通过 <code>启动.bat</code> 或 <code>node src/server/main.ts</code> 启动本地服务，' +
+            '并用浏览器打开控制台打印的 http://127.0.0.1:721/ 地址。</p></div>';
+          document.getElementById('boot-detail').textContent = text || '前端脚本没有执行完成。';
+        }
+        window.addEventListener('error', function (event) {
+          if (document.querySelector('.boot')) {
+            var target = event && event.target;
+            var trace = '';
+            if (event && event.error && event.error.stack) trace = String(event.error.stack);
+            else if (target && target.tagName) trace = '资源加载失败：' + (target.src || target.href || target.tagName);
+            showBootError(trace || (event && event.message) || '前端脚本执行出错。');
+            document.getElementById('boot-trace').textContent = trace;
+          }
+        }, true);
+        setTimeout(function () {
+          if (document.querySelector('.boot:not(.boot-error)')) {
+            showBootError('前端脚本在 6 秒内没有完成初始化。可能是浏览器缓存了旧产物，请强制刷新（Ctrl+F5）。');
+          }
+        }, 6000);
+      })();
+    </script>
+  </body>
+</html>

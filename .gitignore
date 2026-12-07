@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------
+# 心灵终结 INI 快速编辑器 —— 仓库忽略规则（方案 B）
+# 原则：只把「原创代码 + 文档 + 合成测试 fixture」放进仓库；
+#       第三方素材、游戏衍生数据、用户数据、生成物、备份、教程一律不进库。
+# ---------------------------------------------------------------
+
+# ---- 第三方字体 / 精英角标（授权原因，不随仓库分发）----
+# 首次运行请在「图标工坊 → 字体与角标素材」手动导入，来源见 docs/THIRD-PARTY.md
+web/public/fonts/*.bdf
+web/public/raiting-sign.png
+
+# 用户导入的素材（运行时生成）
+data/user-assets/
+
+# ---- 用户数据 / SQLite ----
+data/userdata.db
+data/userdata.db-*
+data/*.db
+data/*.db-*
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# ---- 游戏 / 社区教程衍生数据（不随仓库分发）----
+# 需要知识库的用户请自备游戏文件后本地构建，见 data/README.md
+data/raw/
+data/kb/
+data/kb-build/
+data/build-report.md
+
+# ---- 用户资产与备份（仓库根误设为 iniviewer\ 时的兜底）----
+教程内容/
+原版ini文件备份/
+工具备份/
+缩略图资源/
+战役注册表/
+_work/
+
+# ---- 前端生成物（启动时自动重建）----
+web/dist/
+
+# ---- 测试 / 临时文件 ----
+.out/
+tests/tmp-*
+tests/e2e/fixture*
+tests/e2e/tmp-data/
+*.tmp
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 归档中的二进制与游戏衍生数据 ----
+归档/**/*.exe
+归档/**/gen/
+
+# ---- 依赖 / 环境 / 凭据 ----
+node_modules/
+.env
+.env.*
+*.local
+*.key
+*.pem
+*.token
+secrets/
+credentials.*
+
+# ---- 保留项（不要忽略）----
+# data/README.md        知识库/数据目录说明
+# web/public/fonts/README.txt  字体来源与授权说明

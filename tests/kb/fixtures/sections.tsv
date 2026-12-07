@@ -1,0 +1,19 @@
+file	type	name	cn	en	label	line
+rulesmo	building	GAPOWR	发电厂	Power Plant	NAME:GAPOWR	1
+rulesmo	building	GAPILE	兵营	Barracks	NAME:GAPILE	2
+rulesmo	infantry	E1	美国大兵	G.I.	NAME:E1	3
+rulesmo	vehicle	HTNK	犀牛坦克	Rhino Tank	NAME:HTNK	4
+rulesmo	vehicle	HARV	武装采矿车	War Miner	NAME:HARV	5
+rulesmo	aircraft	ORCA	入侵者战机	Harrier	NAME:ORCA	6
+rulesmo	weapon	M60	机枪	M60		7
+rulesmo	weapon	MissileLauncher	导弹发射器	Missile Launcher		8
+rulesmo	warhead	SA	标准弹头	Standard Warhead		9
+rulesmo	warhead	TESTWH	测试弹头	Test Warhead		10
+rulesmo	superweapon	NukeSpecial	战术核弹	Tactical Nuke	NAME:Nuke	11
+rulesmo	global	General	常规设置	General		12
+artmo	art	GAPOWR	发电厂	Power Plant		13
+artmo	art	GAPILE	兵营	Barracks		14
+artmo	art	E1	美国大兵	G.I.		15
+artmo	art	HTNK	犀牛坦克	Rhino Tank		16
+artmo	art	EXPL	爆炸动画	Explosion		17
+artmo	art	TWLT100	闪烁动画	Twinkle		18

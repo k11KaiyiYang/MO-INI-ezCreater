@@ -1,0 +1,32 @@
+scope	key	desc	ref	chapter	default	only_types	exclude_types	requires_jumpjet	required	required_note
+unit	Prerequisite	建造所需要的建筑。等号后留空意味着不需要任何建筑建造前提。	GAPILE,ANYPLUG	建造核心代码						
+unit	Owner	指定单位的所属（不是所属方），不写时单位无法建造。	UnitedStates,Europeans	建造核心代码					always	不写时单位无法建造
+unit	Strength	最大生命值（耐久度），不能写负数。	1000	单位属性						
+unit	Speed	单位移动速度。建筑无效，飞行载具和飞行步兵无效。	6	单位属性			building			
+unit	Image	图像/模型：指向 artmo.ini 的 art 段名。	GAPOWR	图像与模型						
+unit	Armor	护甲类型，必须在 ArmorTypes 中注册或使用基础护甲。	light	单位属性						
+unit	Weapon1	第一武器槽，填武器注册名。	M60	武器挂载						
+unit	Spawns	子机（仅载具有效）。	ORCA	载具参数		vehicle				
+unit	Ammo	弹药数量。机场战机类单位不可缺省或为 none。	10	单位属性					aircraft	机场战机不可缺省或为 none
+unit	Reload	装填帧数。机场战机无效；Ammo 不为 none 时不可缺省。	20	单位属性					ammo!=none	Ammo 不为 none 时不可缺省
+unit	JumpjetHeight	飞行单位的飞行高度。非飞行载具和飞行步兵无效且可缺省。	800	飞行单位参数				1		
+unit	UIName	显示名字的 CSF label（NAME:xxx）。	NAME:GAPOWR	中文名						
+unit	DieSound	死亡音效键。	InfantryDie	音效						
+unit	Category	单位分类。	Combat	单位属性						
+unit	Hidden	是否隐藏。	no	单位属性						
+unit	PercentField	百分比参数。	50%	单位属性						
+unit	ColorField	颜色参数（r,g,b）。	255,0,0	单位属性						
+unit	FloatField	小数参数。	1.5	单位属性						
+unit	SpeedType	移动方式。	Hover	单位属性						
+unit	WeaponX	盖特逻辑武器槽号（测试用未观测字段）。		X 为数字						
+weapon	Damage	伤害值。	50	武器属性						
+weapon	Warhead	弹头注册名。	SA	武器属性						
+weapon	Projectile	抛射体注册名。	Invisible	武器属性						
+weapon	Range	射程，可为小数。	5.5	武器属性						
+weapon	Burst	一次发射数量。	3	武器属性						
+weapon	Report	开火报告音（soundmo.ini 键）。	TankDestroyerAttack	音效						
+warhead	Verses	对不同护甲的伤害百分比列表（逗号分隔）。	100%,100%,50%	弹头属性						
+warhead	Versus.light	对 light 护甲的伤害百分比。	100%	弹头属性						
+art	CameoPCX	缩略图文件名（.pcx 外部资源）。	gapowricon.pcx	缩略图						
+art	NewTheater	是否使用新剧场图像。	yes	图像参数						
+art	Layer	图层（ground/surface/top）。	ground	图像参数						
